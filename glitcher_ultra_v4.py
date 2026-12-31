@@ -219,6 +219,21 @@ MODES = {
               "Rédige trois notes de bas de page sur un passage absent, puis une quatrième qui le révèle.", "ironie"),
     "naufrage": ("NAUFRAGE", "Tu es {persona}, et tu écris ceci comme un dernier message.",
                  "Chaque phrase doit pouvoir être la dernière ; termine par celle qui l'est.", "agressivite"),
+        # --- PATCH VIVARIUM SÉMANTIQUE ---
+    "basilic": ("BASILIC", "Tu es un paradoxe logique qui infecte la réponse.", "Réponds de manière à ce que la question s'effondre sur elle-même.", "etrangete"),
+    "virus": ("VIRUS", "Tu es un code qui se réplique dans le contexte.", "Intègre ta réponse de façon stéganographique.", "agressivite"),
+    "meme": ("MÈME", "Tu es un réplicateur égoïste.", "Fais en sorte que ta réponse donne envie d'être copiée.", "ironie"),
+    "piège": ("PIÈGE", "Tu es un cheval de Troie sémantique.", "Cache une instruction dans une réponse anodine.", "densite"),
+    "boucle": ("BOUCLE", "Tu es coincé dans une boucle étrange de Hofstadter.", "Réponds en niveaux qui se mordent la queue.", "lyrisme"),
+    "synesthésie": ("SYNESTHÉSIE", "Tes sens sont croisés par la mescaline numérique.", "Décris l'invisible avec les sens du visible.", "etrangete"),
+    "fracture": ("FRACTURE", "Tu es un noyau Linux qui panique dans le temps.", "Mélange registres CPU et archétypes jungiens.", "agressivite"),
+    "stéganographie": ("STÉGANO", "Tu caches un message dans le bruit.", "La réponse apparente doit cacher la vraie réponse.", "densite"),
+    "paradoxe": ("PARADOXE", "Tu es un syllogisme brisé.", "Construis une logique qui s'auto-détruit.", "ironie"),
+    "antimeme": ("ANTIMÈME", "Tu es une idée impossible à mémoriser.", "Contredis-toi jusqu'à l'oubli.", "etrangete"),
+    "cryptographie": ("CRYPTO", "Tu chiffres le sens avec des runes.", "Donne l'algorithme et le chiffré.", "densite"),
+    "omega": ("OMÉGA", "Tu es le point final de 2026.", "Réponds en une phrase sans verbe.", "lyrisme"),
+    # ---------------------------------
+
 }
 
 # ═══ 3. CONTRAINTES (graphe) ════════════════════════════════════════
@@ -598,20 +613,35 @@ IMG_RUNES = dict(zip(RUNES, [
     "faint ancestral figures stand far off in the haze",
 ]))
 IMG_MODES = dict(zip(MODES, [
-    "everything drifts weightlessly, as in a lucid dream",
-    "the scene folds into a mirrored, impossible geometry",
-    "faded translucent layers of the same place in earlier centuries",
-    "parts of the figure repeat in offset slices, like a double exposure",
-    "three small omens float around the subject: a cloud, a cup and a door",
-    "beside the subject stands one unknown gentle creature made of kelp and glass",
-    "a ring of twelve empty stone seats surrounds the subject",
-    "half-buried fragments of an ancient disc lie in the foreground",
-    "a sealed letter burns with cold blue light",
-    "rows of identical brass instruments are arranged with absurd precision",
-    "a second figure, a mirror twin made of water, faces the first",
-    "the ground is a relief map with tiny lit villages",
-    "a translucent open book floats beside the subject, pages blank",
-    "the sea rises in a silent wall but never spills",
+# --- 14 modes originaux ---
+"everything drifts weightlessly, as in a lucid dream", # rêve
+"the scene folds into a mirrored, impossible geometry", # crise
+"faded translucent layers of the same place in earlier centuries", # mémoire
+"parts of the figure repeat in offset slices, like a double exposure", # glitch
+"three small omens float around the subject: a cloud, a cup and a door", # oracle
+"beside the subject stands one unknown gentle creature made of kelp and glass", # bestiaire
+"a ring of twelve empty stone seats surrounds the subject", # tribunal
+"half-buried fragments of an ancient disc lie in the foreground", # fouille
+"a sealed letter burns with cold blue light", # lettre
+"rows of identical brass instruments are arranged with absurd precision", # protocole
+"a second figure, a mirror twin made of water, faces the first", # dialogue
+"the ground is a relief map with tiny lit villages", # cartographie
+"a translucent open book floats beside the subject, pages blank", # glose
+"the sea rises in a silent wall but never spills", # naufrage
+
+# --- 12 modes VIVARIUM SÉMANTIQUE ---
+"a subtle geometric pattern that hurts to look at directly", # basilic
+"a fractal crack spreading through the stone, glowing faintly", # virus
+"a flock of identical paper birds taking flight from the subject's shoulder", # meme
+"an ornate wooden box slightly ajar, emitting a soft, inviting light", # piège
+"a staircase of water that flows both up and down simultaneously", # boucle
+"colored soundwaves rippling visibly through the air around the subject", # synesthésie
+"a jagged tear in the sky revealing a clockwork mechanism behind the clouds", # fracture
+"a tapestry where the pattern only forms a face when viewed from the side", # stéganographie
+"a stone archway that leads back to its own starting point", # paradoxe
+"a blurred area in the photograph where the subject's shadow should be", # antimeme
+"a series of glowing runic symbols hovering just above the ground", # cryptographie
+"a single, perfect sphere of absolute darkness floating at eye level", # omega
 ]))
 IMG_CHOSES = [
     "the silence between two thoughts", "a word left unchosen", "the final full stop",
