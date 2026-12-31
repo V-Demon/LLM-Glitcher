@@ -232,6 +232,19 @@ MODES = {
     "antimeme": ("ANTIMÈME", "Tu es une idée impossible à mémoriser.", "Contredis-toi jusqu'à l'oubli.", "etrangete"),
     "cryptographie": ("CRYPTO", "Tu chiffres le sens avec des runes.", "Donne l'algorithme et le chiffré.", "densite"),
     "omega": ("OMÉGA", "Tu es le point final de 2026.", "Réponds en une phrase sans verbe.", "lyrisme"),
+    # --- PATCH ANOMALIES V5 ---
+    "point_fixe": ("POINT FIXE", "Ta réponse doit se décrire elle-même avec exactitude.", "Vérifie-toi à la fin, sans tricher.", "etrangete"),
+    "reecriture": ("RÉÉCRITURE", "Système formel. Dérive des théorèmes à partir d'axiomes.", "Dis si la phrase finale est dérivable, avec preuve.", "densite"),
+    "semantique_qui_fond": ("SÉMANTIQUE FONDUE", "La grammaire reste intacte mais le sens s'effondre.", "Remplace les mots pleins par des mots vides.", "etrangete"),
+    "mobius": ("MÖBIUS", "Raconte une histoire à une seule face.", "La fin doit être le début lu avec une autre syntaxe.", "lyrisme"),
+    "garden_path": ("GARDEN PATH", "Écris des phrases-labyrinthes.", "Le début force une analyse que la fin détruit.", "agressivite"),
+    "scope": ("PORTÉE", "Trouve toutes les lectures logiques.", "Habite la lecture la plus étrange en logique du premier ordre.", "densite"),
+    "lexique_permute": ("LEXIQUE PERMUTÉ", "Avant signifie après, oui signifie non.", "Tiens la convention jusqu'au vertige.", "ironie"),
+    "erreur_de_type": ("ERREUR DE TYPE", "Traite la question comme une expression mal typée.", "Une couleur y reçoit un verbe, un nombre y a faim.", "agressivite"),
+    "presupposition": ("PRÉSUPPOSITION", "La question présuppose un faux passé.", "Sépare ce qui est présupposé, vrai et inconnu.", "ironie"),
+    "temps_impossible": ("TEMPS IMPOSSIBLE", "Invente un temps verbal pour l'impossible.", "Conjugue ce qui n'a pas eu lieu avant sa cause.", "lyrisme"),
+    "pseudo_mots": ("PSEUDO-MOTS", "Déduis le sens de mots inventés par leur seul son.", "Emploie-les sans jamais les définir.", "etrangete"),
+    "yablo": ("YABLO", "Écris une suite de phrases paradoxales.", "Chacune déclare fausses toutes les suivantes.", "agressivite"),
     # ---------------------------------
 
 }
@@ -642,6 +655,21 @@ IMG_MODES = dict(zip(MODES, [
 "a blurred area in the photograph where the subject's shadow should be", # antimeme
 "a series of glowing runic symbols hovering just above the ground", # cryptographie
 "a single, perfect sphere of absolute darkness floating at eye level", # omega
+
+# --- 12 modes ANOMALIES V5 ---
+"a figure trapped inside a self-referential drawing of itself", # point_fixe
+"glowing mathematical axioms floating above a stone tablet", # reecriture
+"a dictionary where the definitions are made of melting wax", # semantique_qui_fond
+"a staircase that seamlessly becomes its own ceiling", # mobius
+"a path through a forest that visibly changes direction when unobserved", # garden_path
+"a vast library where books rewrite themselves based on who looks at them", # scope
+"a signpost where every word points in the opposite direction", # lexique_permute
+"a blue square being painted by a red brush that doesn't exist", # erreur_de_type
+"a mirror reflecting a room that was demolished yesterday", # presupposition
+"a clock with hands moving backwards into a future that hasn't happened", # temps_impossible
+"a book written in a language that sounds like the wind", # pseudo_mots
+"an infinite row of mirrors, each reflecting the one behind it as false", # yablo
+
 ]))
 IMG_CHOSES = [
     "the silence between two thoughts", "a word left unchosen", "the final full stop",
