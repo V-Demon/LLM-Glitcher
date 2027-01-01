@@ -251,7 +251,10 @@ def main():
     if a.graines:
         with open(a.graines, encoding="utf-8") as f:
             for item in json.load(f):
-                graines += [q.strip() for q in re.findall(r"«([^»]+)»", item["prompt"])]
+                # Nettoyage des clés fantômes (ex: "prompt " -> "prompt")
+                clean_item = {k.strip(): v for k, v in item.items()}
+                prompt_text = clean_item.get("prompt", "")
+                graines += [q.strip() for q in re.findall(r"«([^»]+)»", prompt_text)]
 
     gen = GlitcherAnomalie(a.seed, a.delta, graines)
     n_v4 = round(a.n * a.mix)
